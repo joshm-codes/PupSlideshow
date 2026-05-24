@@ -1,3 +1,6 @@
+## Live Demo
+https://joshm-codes.github.io/PupSlideshow/
+
 ## Screenshot
 ![Puppy Slider Screenshot](PuppySliderScreenShot.png)
 
