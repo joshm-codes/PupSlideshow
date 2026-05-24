@@ -1,3 +1,7 @@
+## Screenshot
+![Puppy Slider Screenshot](PuppySliderScreenShot.png)
+
+
 Puppy Image Slider:
 A simple JS-powered image slider that cycles throuh a set of dog photos.  I built this to practice DOM manipulation, event handling and image transitions.
 
